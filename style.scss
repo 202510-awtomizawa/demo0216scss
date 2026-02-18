@@ -1,0 +1,283 @@
+﻿/*カラー*/
+$c-dark: #4a4a4a;
+$c-base: #9e9e9e;
+$c-light: #f2f2f2;
+$c-text: #333333;
+$c-white: #ffffff;
+
+$line: $c-base;
+$hero-bg: $c-base;
+$news-border: $c-base;
+$footer-icon-bg: $c-dark;
+$footer-icon-color: $c-white;
+
+
+
+/*
+$c-html: #e11d48;
+$c-body: #f97316;
+$c-header: #eab308;
+$c-main: #22c55e;
+$c-section: #3b82f6;
+$c-footer: #a855f7;
+$c-text: #6b7280;
+
+$white: #ffffff;
+$line: #94a3b8;
+$hero-bg: #888;
+$news-border: #aaa;
+$footer-icon-bg: #555;
+$footer-icon-color: #fff;
+*/
+
+$container-max: 1200px;
+$space-0: 0;
+$space-4: 4px;
+$space-6: 6px;
+$space-8: 8px;
+$space-10: 10px;
+$space-16: 16px;
+$space-20: 20px;
+$size-24: 24px;
+$size-48: 48px;
+
+/*枠線幅*/
+$border-w: 1px;
+
+
+@mixin container {
+  max-width: $container-max;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@mixin row($gap: $space-8) {
+  display: flex;
+  gap: $gap;
+  align-items: center;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  outline: 3px solid $c-base;
+  outline-offset: -3px;
+}
+
+body {
+  margin: 0 auto;
+  max-width: $container-max;
+  width: 100%;
+  padding: $space-0;
+  font-family: "Yu Gothic UI", "Segoe UI", sans-serif;
+  outline: 3px solid $c-base;
+  outline-offset: -3px;
+}
+
+#header {
+  @include container;
+}
+
+#navigation {
+  @include row(0);
+  @include container;
+  padding-left: $space-0;
+  padding-right: $space-0;
+  border-top: $border-w solid $c-base;
+  border-bottom: $border-w solid $c-base;
+
+  .nav_item {
+    flex: 1;
+    text-align: center;
+    outline: $border-w solid $c-base;
+    border-left: $border-w solid $c-base;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  #navigation .nav_item:first-child {
+    border-left: none;
+  }
+}
+
+#hero {
+  @include container;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-wrapper {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.hero-slide {
+  flex: 0 0 100%;
+  min-width: 100%;
+  height: 400px;
+  background: $hero-bg;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  color: $c-white;
+}
+
+#news {
+  @include container;
+  padding-left: $space-0;
+  padding-right: $space-0;
+  border-left: 5px solid $news-border;
+}
+
+.news-top {
+  @include row;
+}
+
+#services,
+#campaigns,
+#information,
+#categories,
+#footer {
+  @include container;
+  padding-left: $space-0;
+  padding-right: $space-0;
+
+}
+
+div {
+  padding: $space-8;
+  margin: $space-6;
+  /*outline: $border-w solid $line;*/
+  min-height: $size-24;
+  background: $c-white;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $space-10 $space-20;
+
+
+  >div {
+    flex: 0 0 auto;
+    margin: $space-0;
+    background: $c-white;
+  }
+}
+
+.header-left,
+.header-right {
+  @include row($space-16);
+}
+
+.icon {
+  outline: 2px solid $c-base;
+}
+
+.logo {
+  outline: 2px solid $c-base;
+}
+
+.head_search {
+  margin-left: auto;
+  outline: 2px solid $c-base;
+}
+
+.head_menu {
+  outline: 2px solid $c-base;
+}
+
+header {
+  padding: $space-16;
+  margin-bottom: $space-16;
+  outline: 3px solid $c-base;
+  background: $c-white;
+}
+
+main {
+  padding: $space-16;
+  margin-bottom: $space-16;
+  outline: 3px solid $c-base;
+  background: $c-white;
+}
+
+section {
+  padding: $space-16;
+  outline: 3px solid $c-base;
+  background: $c-white;
+}
+
+footer {
+  padding: $space-16;
+  outline: 3px solid $c-base;
+  background: $c-white;
+}
+
+#campaigns {
+  .campaign-bottom {
+    @include row;
+  }
+}
+
+/*
+h1,
+h2,
+p,
+small {
+  outline: 2px dashed $c-text;
+  padding: $space-4;
+}
+*/
+
+#services {
+
+  .service-top,
+  .service-bottom1,
+  .service-bottom2 {
+    @include row;
+  }
+}
+
+#categories {
+
+  .category-bottom1-top-item,
+  .category-bottom1-bottom-item,
+  .category-bottom2-top-item,
+  .category-bottom2-bottom-item,
+  .category-bottom3-item {
+    @include row;
+  }
+}
+
+#footer {
+  .footer-line1 {
+    @include row;
+
+    >div {
+      width: $size-48;
+      height: $size-48;
+      background: $footer-icon-bg;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    i {
+      color: $footer-icon-color;
+      font-size: 20px;
+    }
+  }
+
+  .footer-line2-bottom-item,
+  .footer-line3-bottom-item,
+  .footer-line4-bottom-item {
+    @include row;
+  }
+}

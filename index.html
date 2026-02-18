@@ -1,0 +1,191 @@
+﻿<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page description">
+    <title>Page Title</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header>
+        <div id="header">
+            <div class="header-left">
+                <div class="head-left-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                <div class="head-left-logo">MobilePlus</div>
+            </div>
+            <div class="header-right">
+                <div class="head-rightsearch"><i class="fa-solid fa-chart-simple"></i><span>検索</span></div>
+                <div class="head-right-menu"><i class="fa-solid fa-bars"></i><span>メニュー</span></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ナビゲーション -->
+    <nav>
+        <div id="navigation">
+            <div class="nav_item">My Mobile</div>
+            <div class="nav_item">Online Shop</div>
+            <div class="nav_item">店舗</div>
+            <div class="nav_item">サポート</div>
+        </div>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    <main>
+        <section id="hero">
+            <div class="hero-wrapper">
+                <div class="hero-slide">Slide1</div>
+                <div class="hero-slide">Slide2</div>
+                <div class="hero-slide">Slide3</div>
+            </div>
+        </section>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                let currentIndex = 0;
+
+                const wrapper = document.querySelector(".hero-wrapper");
+                const slides = document.querySelectorAll(".hero-slide");
+                const hero = document.querySelector("#hero");
+
+                setInterval(() => {
+                    currentIndex = (currentIndex + 1) % slides.length;
+                    const slideWidth = hero.clientWidth;
+                    wrapper.style.transform =
+                        `translateX(-${currentIndex * slideWidth}px)`;
+                }, 3000);
+            });
+        </script>
+
+
+        <!-- ニュース -->
+        <section id="news">
+            <div class="news-top">
+                <div class="news-top-icon"> <i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div class="news-top-title">災害伝言板</div>
+            </div>
+            <div class="news-bottom">災害時の安否確認にご利用ください</div>
+        </section>
+
+
+        <!-- サービス -->
+        <section id="services">
+            <div class="service-top">
+                <div class="service-top-right">サービスから探す</div>
+                <div class="service-top-left">すべて見る</div>
+            </div>
+            <div class="service-bottom1">
+                <div class="service-bottom1-item1">スマートフォン</div>
+                <div class="service-bottom1-item2">料金プラン</div>
+                <div class="service-bottom1-item3">通信エリア</div>
+                <div class="service-bottom1-item4">ホームルーター</div>
+            </div>
+            <div class="service-bottom2">
+                <div class="service-bottom-item5">インターネット</div>
+                <div class="service-bottom-item6">クレジットカード</div>
+                <div class="service-bottom-item7">ポイント</div>
+                <div class="service-bottom-item8">その他</div>
+            </div>
+        </section>
+
+        <!-- キャンペーン -->
+        <section id="campaigns">
+            <div class="campaign-top">
+                <div class="campaign-top-left">キャンペーン・おすすめ</div>
+            </div>
+            <div class="campaign-bottom">
+                <div class="campaign-bottom-item1">期間限定動画見放題プラン初月無料キャンペーン</div>
+                <div class="campaign-bottom-item2">NEW学生限定データ使い放題プラン</div>
+                <div class="campaign-bottom-item3">おすすめ音楽聞き放題３か月無料</div>
+            </div>
+        </section>
+
+        <!-- お知らせ -->
+        <section id="information">
+            <div class="info-top">
+                <div class="info-top-item1">お知らせ</div>
+                <div class="info-top-item2">一覧を見る</div>
+            </div>
+            <div class="info-bottom">
+                <div class="info-bottom-item1">2024.02.04 重要 システムメンテナンスのお知らせ</div>
+                <div class="info-bottom-item2">2024.02.03 お知らせ 新料金プラン「シンプルプラス」提供開始</div>
+                <div class="info-bottom-item3">2024.02.01 キャンペーン 春の乗り換えキャンペーン開始のお知らせ</div>
+            </div>
+        </section>
+
+        <!-- カテゴリー -->
+        <section id="categories">
+            <div class="category-top">各種サービス</div>
+            <div class="category-bottom1"> 金融・決済サービス</div>
+            <div class="category-bottom1-top-item">
+                <div class="category-bottom1-top-item1">Mポイント</div>
+                <div class="category-bottom1-top-item2">M払い</div>
+            </div>
+            <div class="category-bottom1-bottom-item">
+                <div class="category-bottom1-bottom-item1">Mポイント</div>
+                <div class="category-bottom1-bottom-item2">Mカード</div>
+            </div>
+            <div class="category-bottom2">エンターテイメント</div>
+            <div class="category-bottom2-top-item">
+                <div class="category-bottom2-top-item1">M動画</div>
+                <div class="category-bottom2-top-item2">M音楽</div>
+            </div>
+            <div class="category-bottom2-bottom-item">
+                <div class="category-bottom2-bottom-item1">M読書</div>
+                <div class="category-bottom2-bottom-item2">Mゲーム</div>
+            </div>
+            <div class="category-bottom3">生活サービス</div>
+            <div class="category-bottom3-item">
+                <div class="category-bottom3-item1">M電気</div>
+                <div class="category-bottom3-item2">Mガス</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- フッター -->
+    <footer>
+        <div id="footer">
+            <div class="footer-line1">
+                <div class="footer-line1-item1"><i class="fa-solid fa-hashtag"></i></div>
+                <div class="footer-line1-item2"><i class="fa-regular fa-comment-dots"></i></div>
+                <div class="footer-line1-item3"><i class="fa-solid fa-camera"></i></div>
+                <div class="footer-line1-item4"><i class="fa-regular fa-thumbs-up"></i></div>
+                <div class="footer-line1-item5"><i class="fa-solid fa-play"></i></div>
+            </div>
+            <div class="footer-line2">
+                <div class="footer-line2-top">サポート</div>
+                <div class="footer-line2-bottom-item">
+                    <div class="footer-line2-bottom-item1">よくある質問</div>
+                    <div class="footer-line2-bottom-item2">お問い合わせ</div>
+                    <div class="footer-line2-bottom-item3">店舗を探す</div>
+                    <div class="footer-line2-bottom-item4">修理のご案内</div>
+                </div>
+                <div class="footer-line3-top">企業情報</div>
+                <div class="footer-line3-bottom-item">
+                    <div class="footer-line3-bottom-item1">会社概要</div>
+                    <div class="footer-line3-bottom-item2">採用情報</div>
+                    <div class="footer-line3-bottom-item3">IR情報</div>
+                    <div class="footer-line3-bottom-item4">プレリリース</div>
+                </div>
+                <div class="footer-line4-top">規約・ポリシー</div>
+                <div class="footer-line4-bottom-item">
+                    <div class="footer-line4-bottom-item1">利用規約</div>
+                    <div class="footer-line4-bottom-item2">プライバシーポリシー</div>
+                    <div class="footer-line4-bottom-item3">特定商取引法に基づく表記</div>
+                </div>
+                <div class="footer-line5-top">MobilePlus</div>
+                <div class="footer-line5-bottom">© 2024 MobilePlus Corporation. All Rights Reserved.</div>
+
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
